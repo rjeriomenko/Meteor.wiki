@@ -17,14 +17,13 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 * Logged in users can respond to tails with comets
 * Logged in users can leave stars on tails
 * Any user can see a tail's comets and stars
-### **6. Charts and Telescope** (3 days)
+### **6. Charts and Feed** (3 days)
 * Logged in users can chart other users
-* Logged in users will see a customized telescope based on charts
+* Logged in users will see a custom feed based on charts
 ### **7. Constellations** (2 days)
 * Logged in users can join constellations
-* Logged in users will see tails from their constellations
+* Logged in users will see a custom feed based on constellations
 * Logged in users can add tails to their constellations
 ### **8. Spaces***(1 day)
 * Logged in users can bookmark public tails by adding them to spaces
 ### **9. Production README**  (0.5 days)
-
