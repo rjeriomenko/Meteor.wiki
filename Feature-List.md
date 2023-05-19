@@ -11,7 +11,7 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 * Users can't use certain features without logging in (publishing tails/leaving comets)
 ### **3. Tails** (4 days)
 * Logged in users can create tails using the tail user interface
-* Logged in user can edit and delete tails
+* Logged in users can edit and delete tails
 * Any user can visit public tails
 ### **4. Comets and Stars** (1 days)
 * Logged in users can respond to tails with comets
@@ -22,7 +22,7 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 * Logged in users will see a custom feed based on charts
 ### **7. Constellations** (2 days)
 * Logged in users can join constellations
-* Logged in users will see a custom feed based on constellations
+* Logged in users will see a custom feed based on constellations and charts
 * Logged in users can add tails to their constellations
 ### **8. Spaces** (1 day)
 * Logged in users can bookmark public tails by adding them to spaces
