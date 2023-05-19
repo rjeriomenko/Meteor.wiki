@@ -4,3 +4,5 @@ Welcome to the Meteor wiki!
 
 [Meteor Live](https://github.com/rjeriomenko/Meteor/wiki)
 
+- [Feature List](https://github.com/rjeriomenko/Meteor/wiki/Feature-List)
+
