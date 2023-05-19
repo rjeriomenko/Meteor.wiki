@@ -77,6 +77,16 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+## `constellations` -- JOINS TABLE INC
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null                       |
+| user_id     | integer   | not null, indexed, foreign key |
+| tail_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
 ## `template`
 
 | column name | data type | details  |
