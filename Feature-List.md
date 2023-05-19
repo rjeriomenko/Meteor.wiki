@@ -2,15 +2,29 @@
 
 [Meteor Live](https://github.com/rjeriomenko/Meteor/wiki)
 
-Meteor, a Medium clone, is a digital publishing application that allows users to create, customize, publish, and discover pieces of writing.
+Meteor, a Medium clone, is a digital publishing application that allows users to create, customize, publish, and discover pieces of writing -- called tails.
 
-### **1. Hosting**
-### **2. New account creation, login and guest/demo login**
-### **3. Stories**
-### **4. Commenting on stories**
-### **5. Follows / Feed**
-### **6. Likes**
-### **7. Topics/categories**
-### **8. Bookmarks**
-### **9. Production README** 
+### **1. Hosting** (1 day)
+### **2. New Account Creation, Login and Demo Login** (2 days)
+* Users can sign up, sign in, and logout
+* Users can use a demo login to demo the site
+* Users can't use certain features without logging in (publishing tails/leaving comets)
+### **3. Tails** (4 days)
+* Logged in users can create tails using the tail user interface
+* Logged in user can edit and delete tails
+* Any user can visit public tails
+### **4. Comets and Stars** (1 days)
+* Logged in users can respond to tails with comets
+* Logged in users can leave stars on tails
+* Any user can see a tail's comets and stars
+### **6. Charts and Telescope** (3 days)
+* Logged in users can chart other users
+* Logged in users will see a customized telescope based on charts
+### **7. Constellations** (2 days)
+* Logged in users can join constellations
+* Logged in users will see tails from their constellations
+* Logged in users can add tails to their constellations
+### **8. Spaces***(1 day)
+* Logged in users can bookmark public tails by adding them to spaces
+### **9. Production README**  (0.5 days)
 
