@@ -28,14 +28,14 @@
 
 ## `tails`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | bigint    | not null                       |
-| content     | string    | not null                       |
-| author_id   | integer   | not null, indexed, foreign key |
-| publish_time| string    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| id            | bigint    | not null                       |
+| content       | string    | not null                       |
+| author_id     | integer   | not null, indexed, foreign key |
+| publish_time  | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 
 ## `comets`
 
@@ -78,16 +78,26 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## `constellations` -- JOINS TABLE INC
+## `constellations`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null                       |
 | name        | string    | not null, indexed, unique      |
-| user_id     | integer   | not null, indexed, foreign key |
-| tail_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+## `constellation_members` -- JOINS TABLE INC
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| id                | bigint    | not null                       |
+| name              | string    | not null, indexed, unique      |
+| constellation_id  | integer   | not null, indexed, foreign key |
+| user_id           | integer   | indexed, foreign key           |
+| tail_id           | integer   | indexed, foreign key           |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
 
 ## `template`
 
