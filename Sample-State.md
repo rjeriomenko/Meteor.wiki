@@ -40,6 +40,20 @@
                 content: "JSON stringified body content and body formatting"
             }
         },
+        comets : {
+            1: {
+                id: 1,
+                userId: 2,
+                tailId: 2,
+                body: "DeGroot Keep sounds like a nice place. I'd love to visit."
+            },
+            2: {
+                id: 2,
+                userId: 1,
+                tailId: 2,
+                body: "Can't wait ta show ya my Claidheamh Mòr collection."
+            },
+        },
         feedItems: {
             1: {
                 id: 1,
