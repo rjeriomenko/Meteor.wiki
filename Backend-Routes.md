@@ -49,8 +49,8 @@
 `POST /api/spaces/:user-id` - add a user to a constellation  
 `POST /api/spaces/:tail-id` - add a tail to a constellation  
 `DELETE /api/constellations/:id` - remove a specific constellation  
-`DELETE /api/constellations/:id` - remove a specific user from a constellation  
-`DELETE /api/constellations/:id` - remove a specific tail from a constellation  
+`DELETE /api/constellations/:user-id` - remove a specific user from a constellation  
+`DELETE /api/constellations/:tail-id` - remove a specific tail from a constellation  
 
 ### profiles
 `GET /api/profiles/:id` - returns a user's profile  
