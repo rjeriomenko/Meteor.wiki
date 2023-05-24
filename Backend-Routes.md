@@ -51,3 +51,7 @@
 `DELETE /api/constellations/:id` - remove a specific constellation  
 `DELETE /api/constellations/:id` - remove a specific user from a constellation  
 `DELETE /api/constellations/:id` - remove a specific tail from a constellation  
+
+### profiles
+`GET /api/profiles/:id` - returns a user's profile  
+`PATCH /api/profiles/:id` - updates a user's profile
