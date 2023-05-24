@@ -6,15 +6,15 @@
         users: {
             1: {
                 id: 1,
-                username: Demo_Man,
+                username: "Demo_Man",
             },
             2: {
                 id: 2,
-                username: Barack_Obama,
+                username: "Barack_Obama",
             },
             3: {
                 id: 3,
-                username: Rokas_Jeriomenko,
+                username: "Rokas_Jeriomenko",
             }
         },
         tails: {
