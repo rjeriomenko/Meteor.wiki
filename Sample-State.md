@@ -1,6 +1,7 @@
 [Meteor Live](https://github.com/rjeriomenko/Meteor/wiki)
 
-`{
+```
+{
     entities: { 
         users: {
             1: {
@@ -126,4 +127,5 @@
         login: ["Username is blank", "Password is blank"],
     },
     ui: { loading: false }
-}`
+}
+```
