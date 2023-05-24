@@ -34,7 +34,6 @@
 | content     | string    | not null                       |
 | author_id   | integer   | not null, indexed, foreign key |
 | publish_time| string    | not null                       |
-| tags        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
