@@ -58,13 +58,13 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `follows` -- JOINS TABLE INC
+## `charts` -- JOINS TABLE INC
 
 | column name             | data type | details                        |
 |-------------------------|-----------|--------------------------------|
 | `id`                    | bigint    | not null                       |
-| `follower_user_id`      | integer   | not null, indexed, foreign key |
-| `following_user_id`     | integer   | not null, indexed, foreign key |
+| `charter_user_id`       | integer   | not null, indexed, foreign key |
+| `chartee_user_id`       | integer   | not null, indexed, foreign key |
 | `created_at`            | datetime  | not null                       |
 | `updated_at`            | datetime  | not null                       |
 
