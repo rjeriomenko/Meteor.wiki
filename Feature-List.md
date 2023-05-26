@@ -30,7 +30,7 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
    
    
    
-## **Bonus**
+**Bonus**
 ### Spaces
 * Logged in users can bookmark public tails by adding them to spaces
 ### Search
