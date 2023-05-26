@@ -4,13 +4,6 @@
 
 Meteor, a Medium clone, is a digital publishing application that allows users to create, customize, publish, and discover pieces of writing -- called tails.
 
-Tails -> Posts/Articles
-Comets -> Comments
-Stars -> Likes
-Charts -> Subscribe/Follow
-Constellations -> Group
-Spaces -> Save/Bookmark
-
 ### **1. Hosting** (1 day)
 ### **2. New Account Creation, Login and Demo Login** (2 days)
 * Users can sign up, sign in, and logout
