@@ -104,11 +104,13 @@
         spaces: {
             1: {
                 id: 1,
+                name: "Physical Health",
                 userId: 1,
                 tailId: 2
             },
             2: {
                 id: 2,
+                name: "Reading",
                 userId: 1,
                 tailId: 5
             }
@@ -116,16 +118,19 @@
         constellations: {
             1: {
                 id: 1,
+                name: "Scottish Pride",
                 userId: null,
                 tailId: 2
             },
             2: {
                 id: 2,
-                userId: 2,
+                name: "Scottish Pride",
+                userId: 1,
                 tailId: null
             },
             3: {
                 id: 3,
+                name: "Technology & Us"
                 userId: null,
                 tailId: 3
             }
