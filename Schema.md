@@ -31,6 +31,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | bigint    | not null                       |
+| `title`         | string    | not null                       |
 | `content`       | string    | not null                       |
 | `author_id`     | integer   | not null, indexed, foreign key |
 | `publish_time`  | string    | not null                       |
