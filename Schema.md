@@ -78,7 +78,6 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
 ## `space_members` -- JOINS TABLE INC
 
 | column name | data type | details                        |
@@ -109,17 +108,3 @@
 | tail_id           | integer   | indexed, foreign key           |
 | created_at        | datetime  | not null                       |
 | updated_at        | datetime  | not null                       |
-
-## `template`
-
-| column name | data type | details  |
-|-------------|-----------|----------|
-| id          | bigint    | not null |
-|             | string    | not null |
-|             | string    | not null |
-|             | string    | not null |
-|             | string    | not null |
-|             | string    | not null |
-|             | string    | not null |
-| created_at  | datetime  | not null |
-| updated_at  | datetime  | not null |
