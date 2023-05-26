@@ -58,7 +58,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-## `charts` -- JOINS TABLE INC
+## `charts`
 
 | column name             | data type | details                        |
 |-------------------------|-----------|--------------------------------|
