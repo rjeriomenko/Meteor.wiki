@@ -106,33 +106,27 @@
                 id: 1,
                 name: "Physical Health",
                 userId: 1,
-                tailId: 2
+                tailId: [tailId1, tailId2, tailId3]
             },
             2: {
                 id: 2,
                 name: "Reading",
                 userId: 1,
-                tailId: 5
+                tailId: [tailId1]
             }
         },
         constellations: {
             1: {
                 id: 1,
                 name: "Scottish Pride",
-                userId: null,
-                tailId: 2
+                users: [userId1, userId2, userId3],
+                tails: [tailId1, tailId2, tailId3]
             },
             2: {
                 id: 2,
-                name: "Scottish Pride",
-                userId: 1,
-                tailId: null
-            },
-            3: {
-                id: 3,
                 name: "Technology & Us"
-                userId: null,
-                tailId: 3
+                userId: [userId1, userId2],
+                tailId: [tailId1]
             }
         },
         profile: { aboutBody: "Welcome to my About page!" }
