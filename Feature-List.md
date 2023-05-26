@@ -26,7 +26,10 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 * Logged in users can add tails to their constellations
 
 ### **8. Production README**  (0.5 days)    
-  
+   
+   
+   
+   
 ## **Bonus**
 ### Spaces
 * Logged in users can bookmark public tails by adding them to spaces
