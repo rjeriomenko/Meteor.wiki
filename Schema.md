@@ -68,13 +68,24 @@
 | created_at            | datetime  | not null                       |
 | updated_at            | datetime  | not null                       |
 
-## `spaces` -- JOINS TABLE INC
+## `spaces`
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
-| user_id     | integer   | not null, indexed, foreign key |
+| name        | integer   | not null, indexed              |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+## `space_members` -- JOINS TABLE INC
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | bigint    | not null                       |
+| space_id    | integer   | not null, indexed, foreign key |
+| tail_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
