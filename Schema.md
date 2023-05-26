@@ -54,19 +54,19 @@
 |-------------|-----------|--------------------------------|
 | id          | bigint    | not null                       |
 | user_id     | integer   | not null, indexed, foreign key |
-| user_id     | integer   | not null, indexed, foreign key |
+| tail_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 ## `follows` -- JOINS TABLE INC
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | bigint    | not null                       |
-| user_id     | integer   | not null, indexed, foreign key |
-| tail_id     | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name           | data type | details                        |
+|-----------------------|-----------|--------------------------------|
+| id                    | bigint    | not null                       |
+| follower_user_id      | integer   | not null, indexed, foreign key |
+| following_user_id     | integer   | not null, indexed, foreign key |
+| created_at            | datetime  | not null                       |
+| updated_at            | datetime  | not null                       |
 
 ## `spaces` -- JOINS TABLE INC
 
