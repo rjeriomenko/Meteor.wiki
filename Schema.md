@@ -18,7 +18,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-## `tails`
+## `tales`
 
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
@@ -37,7 +37,7 @@
 | `id`          | bigint    | not null                       |
 | `text`        | string    | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `tail_id`     | integer   | not null, indexed, foreign key |
+| `tale_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
@@ -47,7 +47,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign key |
-| `tail_id`     | integer   | not null, indexed, foreign key |
+| `tale_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
@@ -67,7 +67,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | bigint    | not null                       |
 | `space_name`  | integer   | not null, indexed              |
-| `tail_id`     | integer   | not null, indexed, foreign key |
+| `tale_id`     | integer   | not null, indexed, foreign key |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
@@ -80,6 +80,6 @@
 | `name`                | string    | not null, indexed, unique      |
 | `constellation_name`  | integer   | not null, indexed              |
 | `user_id`             | integer   | indexed, foreign key           |
-| `tail_id`             | integer   | indexed, foreign key           |
+| `tale_id`             | integer   | indexed, foreign key           |
 | `created_at`          | datetime  | not null                       |
 | `updated_at`          | datetime  | not null                       |
