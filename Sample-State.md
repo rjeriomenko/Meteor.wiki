@@ -17,7 +17,7 @@
                 username: "Rokas_Jeriomenko"
             }
         },
-        tails: {
+        tales: {
             1: {
                 id: 1,
                 author_id: 2,
@@ -44,32 +44,32 @@
             1: {
                 id: 1,
                 userId: 2,
-                tailId: 2,
+                taleId: 2,
                 body: "DeGroot Keep sounds like a nice place. I'd love to visit."
             },
             2: {
                 id: 2,
                 userId: 1,
-                tailId: 2,
+                taleId: 2,
                 body: "Can't wait ta show ya my Claidheamh Mòr collection."
             },
         },
         feedItems: {
             1: {
                 id: 1,
-                tailId: 5
+                taleId: 5
             },
             2: {
                 id: 2,
-                tailId: 6
+                taleId: 6
             },
             3: {
                 id: 3,
-                tailId: 7
+                taleId: 7
             },
             4: {
                 id: 4,
-                tailId: 8
+                taleId: 8
             }
         },
         charts: {
@@ -88,17 +88,17 @@
             1: {
                 id: 1,
                 userId: 1,
-                tailId: 2
+                taleId: 2
             },
             2: {
                 id: 2,
                 userId: 1,
-                tailId: 3
+                taleId: 3
             },
             3: {
                 id: 3,
                 userId: 1,
-                tailId: 4
+                taleId: 4
             }
         },
         spaces: {
@@ -106,13 +106,13 @@
                 id: 1,
                 name: "Physical Health",
                 userId: 1,
-                tailId: [tailId1, tailId2, tailId3]
+                taleId: [taleId1, taleId2, taleId3]
             },
             2: {
                 id: 2,
                 name: "Reading",
                 userId: 1,
-                tailId: [tailId1]
+                taleId: [taleId1]
             }
         },
         constellations: {
@@ -120,13 +120,13 @@
                 id: 1,
                 name: "Scottish Pride",
                 users: [userId1, userId2, userId3],
-                tails: [tailId1, tailId2, tailId3]
+                tales: [taleId1, taleId2, taleId3]
             },
             2: {
                 id: 2,
                 name: "Technology & Us"
                 userId: [userId1, userId2],
-                tailId: [tailId1]
+                taleId: [taleId1]
             }
         },
         profile: { aboutBody: "Welcome to my About page!" }
@@ -136,7 +136,7 @@
         currentUserId: 1
     },
     errors: { 
-        tail: ["Title is too short"],
+        tale: ["Title is too short"],
         login: ["Username is blank", "Password is blank"],
     },
     ui: { loading: false }
