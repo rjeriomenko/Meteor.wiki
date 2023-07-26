@@ -28,10 +28,10 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 
 ## **Bonus**
 ### Spaces (Reading Lists)
-* Logged in users can bookmark public tails by adding them to spaces
+* Logged in users can bookmark public tales by adding them to spaces
 ### Search
-* Logged in users can search for tails and other users
+* Logged in users can search for tales and other users
 ### Publish Pages
 * User-created webpages hosted on Meteor
-* Users can publish tails to their publish pages
+* Users can publish tales to their publish pages
 * Logged in users can format the way their publish pages appear
