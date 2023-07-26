@@ -8,7 +8,7 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 ### **2. New Account Creation, Login and Demo Login** (2 days)
 * Users can sign up, sign in, and logout
 * Users can use a demo login to demo the site
-* Users can't use certain features without logging in (publishing tails/leaving comets)
+* Users can't use certain features without logging in (publishing tales/leaving comets)
 ### **3. Tales (Articles)** (4 days)
 * Logged in users can create tales using the tale publish interface
 * Logged in users can edit and delete tales
