@@ -2,7 +2,7 @@ Welcome to the Meteor wiki!
 
 # Meteor Design Documents
 
-[Meteor Live](https://github.com/rjeriomenko/Meteor/wiki)
+[Meteor Live](https://meteor.onrender.com)
 
 - [Feature List](https://github.com/rjeriomenko/Meteor/wiki/feature-list)
 - [Schema](https://github.com/rjeriomenko/Meteor/wiki/schema)
