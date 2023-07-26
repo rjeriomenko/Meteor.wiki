@@ -1,9 +1,6 @@
-Welcome to the Meteor wiki!
-
-# Meteor Design Documents
-
 [Meteor Live](https://meteor.onrender.com)
 
+# Meteor Design Documents
 - [Feature List](https://github.com/rjeriomenko/Meteor/wiki/feature-list)
 - [Schema](https://github.com/rjeriomenko/Meteor/wiki/schema)
 - [Sample State](https://github.com/rjeriomenko/Meteor/wiki/sample-state)
