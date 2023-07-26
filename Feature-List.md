@@ -20,17 +20,13 @@ Meteor, a Medium clone, is a digital publishing application that allows users to
 ### **5. Charts (Follows) and Feed** (3 days)
 * Logged in users can chart other users
 * Logged in users will see a custom feed based on charts
-### **6. Constellations (Tags) (** (2 days)
-* Logged in users can follow constellations
-* Logged in users will see a custom feed based on constellations and charts
-* Logged in users can add tales to constellations
+### **6. Constellations (Tags) and Search** (2 days)
+* Any user can filter the feed using constellations and search results
 ### **7. Production README**  (0.5 days)  
 
 ## **Bonus**
 ### Spaces (Reading Lists)
 * Logged in users can bookmark public tales by adding them to spaces
-### Search
-* Logged in users can search for tales and other users
 ### Publish Pages
 * User-created webpages hosted on Meteor
 * Users can publish tales to their publish pages
