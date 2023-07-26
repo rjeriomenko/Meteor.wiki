@@ -1,4 +1,4 @@
-[Meteor Live](https://github.com/rjeriomenko/Meteor/wiki)
+[Meteor Live](https://meteor.onrender.com)
 
 `/`  
 - Home
